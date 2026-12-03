@@ -122,6 +122,7 @@ nav.tabs a .n{position:absolute;top:6px;left:calc(50% + 6px);background:var(--ac
 .note{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:12px 14px;font-size:14px;margin:0 0 6px}
 .note svg{width:20px;height:20px;flex:none;color:var(--acc);margin-top:1px}
 .chip.add{border-style:dashed;color:var(--mute)}
+[hidden]{display:none!important}
 .catform{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:10px}
 .ulist{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .ulist span{display:inline-flex;align-items:center;gap:4px;border:1.5px solid var(--line);border-radius:999px;padding:4px 4px 4px 12px;font-size:14px}
@@ -173,19 +174,19 @@ const T={
   allSeen:'Hepsini açtın',thisWeek:'Bu hafta',daysLogged:'gün kayıtlı',forThis:'Buna göre öneri al',share:'Paylaş',sharedVia:'Vibeo ile buldum',addCat:'Tür ekle',catPh:'Örn. Elektrik otomasyonu, KPSS',catAdded:'Tür eklendi',catDel:'Tür silindi',myCats:'Kendi türlerin',noCats:'Keşfet ekranındaki "+ Tür ekle" ile kendi türünü oluştur.',del:'Sil',
   smart:'Saate göre akıllı seçim',smartHelp:'Uygulamayı açtığında ruh hali ve süre saate göre önceden seçilir.',smartTail:'İstediğin gibi değiştirebilirsin.',pMorning:'Sabah olduğu için Motive ve Meraklı seçildi.',pDay:'Gün ortası için Odak ve Meraklı seçildi.',pEvening:'Akşam için Mutlu ve Yorgun seçildi.',pNight:'Gece için sakin seçenekler hazırlandı.',
   remind:'Günlük hatırlatma',remindHelp:'Seçtiğin saatte "Bugün nasılsın?" bildirimi gelir.',remindWeb:'Bildirimler Android uygulamasında çalışır.',remindOn:'Hatırlatma kuruldu',remindOff:'Hatırlatma kapatıldı',nTitle:'Bugün nasılsın?',nBody:'Ruh halini seç, sana uygun videoları bulalım.',
-  wk:{mutlu:'Bu hafta {n} gün mutluydun. Böyle devam!',yorgun:'Bu hafta {n} gün yorgundun. Kendine dinlenme zamanı ayır.',stresli:'Bu hafta {n} gün stresliydin. Biraz yavaşlamaya ne dersin?',motivasyon:'Bu hafta {n} gün motivasyon aradın. Hedeflerine odaklanmışsın.',huzunlu:'Bu hafta {n} gün hüzünlüydün. Moral veren bir şeyler iyi gelebilir.',merakli:'Bu hafta {n} gün meraklıydın. Öğrenmeye açık bir hafta.',sikilmis:'Bu hafta {n} gün sıkıldın. Yeni bir tür denemeye ne dersin?',odak:'Bu hafta {n} gün odaklanmak istedin. Verimli bir hafta.'},multi:'Ruh hali ve türde birden fazla seçim yapabilirsin.',selected:'seçili',mix:'seçtiğin ruh hallerinden karışık öneriler.',allSeenSub:'"Başka öneriler"e dokun ya da Ayarlar\'dan izlenenleri göster.',noFav:'Henüz favori yok',noFavSub:'Önerilerdeki kalp simgesine dokun ya da bir YouTube bağlantısı yapıştır.',paste:'YouTube bağlantısı yapıştır',add:'Ekle',badLink:'Bu geçerli bir YouTube video bağlantısı değil',added:'Favorilere eklendi',removed:'Favorilerden çıkarıldı',
+  wk:{mutlu:'Bu hafta {n} gün mutluydun. Böyle devam!',yorgun:'Bu hafta {n} gün yorgundun. Kendine dinlenme zamanı ayır.',stresli:'Bu hafta {n} gün stresliydin. Biraz yavaşlamaya ne dersin?',motivasyon:'Bu hafta {n} gün motivasyon aradın. Hedeflerine odaklanmışsın.',huzunlu:'Bu hafta {n} gün hüzünlüydün. Moral veren bir şeyler iyi gelebilir.',merakli:'Bu hafta {n} gün meraklıydın. Öğrenmeye açık bir hafta.',sikilmis:'Bu hafta {n} gün sıkıldın. Yeni bir tür denemeye ne dersin?',odak:'Bu hafta {n} gün odaklanmak istedin. Verimli bir hafta.'},multi:'Her bölümde birden fazla seçebilirsin. Seçtiklerinden herhangi birine uyan videolar gelir.',or:'veya',selected:'seçili',mix:'seçtiğin ruh hallerinden karışık öneriler.',allSeenSub:'"Başka öneriler"e dokun ya da Ayarlar\'dan izlenenleri göster.',noFav:'Henüz favori yok',noFavSub:'Önerilerdeki kalp simgesine dokun ya da bir YouTube bağlantısı yapıştır.',paste:'YouTube bağlantısı yapıştır',add:'Ekle',badLink:'Bu geçerli bir YouTube video bağlantısı değil',added:'Favorilere eklendi',removed:'Favorilerden çıkarıldı',
   noHist:'Henüz geçmiş yok',recent:'Son açılanlar',noHistSub:'Açtığın öneriler burada görünür.',total:'toplam',week:'bu hafta',topMood:'en sık',byMood:'Ruh haline göre',clear:'Geçmişi temizle',sure:'Emin misin? Tekrar dokun',cleared:'Geçmiş temizlendi',
   uiLang:'Uygulama dili',contentLang:'Video dili',theme:'Tema',auto:'Otomatik',light:'Açık',dark:'Koyu',hideSeen:'İzlenenleri gizle',keywords:'Ruh hali kelimelerini düzenle',kwHelp:'Her satır bir arama ifadesi. Değişiklikler hemen uygulanır.',resetKw:'Kelimeleri sıfırla',reset:'Tüm verileri sil',resetDone:'Veriler silindi',
-  savedAcc:'Favoriler ve geçmiş hesabına kayıtlı; yalnızca sen görürsün.',savedDev:'Favoriler ve geçmiş bu cihazda saklanır.',manual:'Elle eklendi',video:'Video',search:'YouTube araması',opens:'YouTube\'da açılır',about:'Vibeo 2.3 · YouTube\'un resmi uygulaması değildir.'},
+  savedAcc:'Favoriler ve geçmiş hesabına kayıtlı; yalnızca sen görürsün.',savedDev:'Favoriler ve geçmiş bu cihazda saklanır.',manual:'Elle eklendi',video:'Video',search:'YouTube araması',opens:'YouTube\'da açılır',about:'Vibeo 2.4 · YouTube\'un resmi uygulaması değildir.'},
  en:{morning:'Good morning',day:'Good afternoon',evening:'Good evening',night:'Good night',ask:'How are you feeling today?',askSub:'Pick a mood, a topic and your time; we\'ll find videos that fit.',mood:'Mood',cat:'What do you want to watch?',dur:'How much time do you have?',go:'Show picks',surprise:'Surprise',forYou:'For you',more:'More picks',suggestions:'picks',hiddenN:'watched hidden',
   discover:'Discover',favs:'Favorites',hist:'History',settings:'Settings',fav:'Add to favorites',unfav:'Remove from favorites',seen:'Watched',markSeen:'Mark watched',unseen:'Mark unwatched',
   allSeen:'You\'ve opened them all',thisWeek:'This week',daysLogged:'days logged',forThis:'Get picks for this',share:'Share',sharedVia:'Found with Vibeo',addCat:'Add topic',catPh:'e.g. Automation, Exam prep',catAdded:'Topic added',catDel:'Topic deleted',myCats:'Your topics',noCats:'Create one with "+ Add topic" on Discover.',del:'Delete',
   smart:'Smart time-based picks',smartHelp:'Mood and length are pre-selected for the time of day when you open the app.',smartTail:'Change it any time.',pMorning:'It\'s morning, so Driven and Curious are picked.',pDay:'Midday: Focused and Curious are picked.',pEvening:'Evening: Happy and Tired are picked.',pNight:'Night: calm options are ready.',
   remind:'Daily reminder',remindHelp:'Get a "How are you today?" notification at your chosen time.',remindWeb:'Notifications work in the Android app.',remindOn:'Reminder set',remindOff:'Reminder off',nTitle:'How are you today?',nBody:'Pick your mood and we\'ll find videos for it.',
-  wk:{mutlu:'You felt happy on {n} days this week. Keep it up!',yorgun:'You were tired on {n} days this week. Make time to rest.',stresli:'You were stressed on {n} days this week. Time to slow down?',motivasyon:'You looked for motivation on {n} days. Focused week.',huzunlu:'You felt low on {n} days this week. Something uplifting may help.',merakli:'You were curious on {n} days this week. A week of learning.',sikilmis:'You were bored on {n} days. Try a new topic?',odak:'You wanted to focus on {n} days. Productive week.'},multi:'Pick as many moods and topics as you like.',selected:'selected',mix:'a mix for the moods you picked.',allSeenSub:'Tap "More picks" or show watched items in Settings.',noFav:'No favorites yet',noFavSub:'Tap the heart on a pick or paste a YouTube link.',paste:'Paste a YouTube link',add:'Add',badLink:'That is not a valid YouTube video link',added:'Added to favorites',removed:'Removed from favorites',
+  wk:{mutlu:'You felt happy on {n} days this week. Keep it up!',yorgun:'You were tired on {n} days this week. Make time to rest.',stresli:'You were stressed on {n} days this week. Time to slow down?',motivasyon:'You looked for motivation on {n} days. Focused week.',huzunlu:'You felt low on {n} days this week. Something uplifting may help.',merakli:'You were curious on {n} days this week. A week of learning.',sikilmis:'You were bored on {n} days. Try a new topic?',odak:'You wanted to focus on {n} days. Productive week.'},multi:'Pick as many as you like in each section. You get videos that match any of them.',or:'or',selected:'selected',mix:'a mix for the moods you picked.',allSeenSub:'Tap "More picks" or show watched items in Settings.',noFav:'No favorites yet',noFavSub:'Tap the heart on a pick or paste a YouTube link.',paste:'Paste a YouTube link',add:'Add',badLink:'That is not a valid YouTube video link',added:'Added to favorites',removed:'Removed from favorites',
   noHist:'No history yet',recent:'Recently opened',noHistSub:'Picks you open show up here.',total:'total',week:'this week',topMood:'top mood',byMood:'By mood',clear:'Clear history',sure:'Sure? Tap again',cleared:'History cleared',
   uiLang:'App language',contentLang:'Video language',theme:'Theme',auto:'Auto',light:'Light',dark:'Dark',hideSeen:'Hide watched',keywords:'Edit mood keywords',kwHelp:'One search phrase per line. Changes apply right away.',resetKw:'Reset keywords',reset:'Delete all data',resetDone:'Data deleted',
-  savedAcc:'Favorites and history are saved to your account; only you can see them.',savedDev:'Favorites and history are stored on this device.',manual:'Added by you',video:'Video',search:'YouTube search',opens:'Opens in YouTube',about:'Vibeo 2.3 · Not an official YouTube app.'}};
+  savedAcc:'Favorites and history are saved to your account; only you can see them.',savedDev:'Favorites and history are stored on this device.',manual:'Added by you',video:'Video',search:'YouTube search',opens:'Opens in YouTube',about:'Vibeo 2.4 · Not an official YouTube app.'}};
 
 /* ---------- state ---------- */
 const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -206,6 +207,7 @@ const M=id=>MOODS.find(x=>x.id===id)||MOODS[0],C=id=>allCats().find(x=>x.id===id
 const kw=(m,l)=>{const v=map[m.id+'-'+l];return v&&v.length?v:m.q[l]};
 if(!Array.isArray(st.moods)||!st.moods.length)st.moods=[st.mood];
 if(!Array.isArray(st.cats)||!st.cats.length)st.cats=[st.cat];
+if(!Array.isArray(st.durs)||!st.durs.length)st.durs=[st.dur||'orta'];
 const dayKey=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const saveSet=()=>ls.set('vb-set',st);
 const toggleIn=(arr,v)=>arr.includes(v)?(arr.length>1?arr.filter(x=>x!==v):arr):arr.concat(v);
@@ -273,9 +275,9 @@ function logToday(){
   st.lastPick=Date.now();saveSet();persist();
 }
 /* time of day presets for the smart pre-selection */
-const PRESET=h=>h>=5&&h<11?{k:'pMorning',moods:['motivasyon','merakli'],dur:'orta'}:h<17&&h>=11?{k:'pDay',moods:['odak','merakli'],dur:'orta'}:h<22&&h>=17?{k:'pEvening',moods:['mutlu','yorgun'],dur:'uzun'}:{k:'pNight',moods:['yorgun','stresli'],dur:'kisa'};
+const PRESET=h=>h>=5&&h<11?{k:'pMorning',moods:['motivasyon','merakli'],durs:['kisa','orta']}:h<17&&h>=11?{k:'pDay',moods:['odak','merakli'],durs:['orta']}:h<22&&h>=17?{k:'pEvening',moods:['mutlu','yorgun'],durs:['orta','uzun']}:{k:'pNight',moods:['yorgun','stresli'],durs:['kisa']};
 let smartNote=null;
-if(st.smart&&Date.now()-(st.lastPick||0)>4*36e5){const pr=PRESET(new Date().getHours());st.moods=pr.moods.slice();st.mood=st.moods[0];st.dur=pr.dur;smartNote=pr.k;saveSet()}
+if(st.smart&&Date.now()-(st.lastPick||0)>4*36e5){const pr=PRESET(new Date().getHours());st.moods=pr.moods.slice();st.mood=st.moods[0];st.durs=pr.durs.slice();st.dur=st.durs[0];smartNote=pr.k;saveSet()}
 function weekCard(withBtn){
   const L=st.ui,days=[],cnt={};const names=L==='tr'?['Paz','Pzt','Sal','Çar','Per','Cum','Cmt']:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=dayKey(d),ms=lib.log[k]||[];ms.forEach(m=>cnt[m]=(cnt[m]||0)+1);days.push({n:names[d.getDay()],ms,today:i===0})}
@@ -291,13 +293,17 @@ const hasNative=()=>!!(window.VibeoAndroid&&window.VibeoAndroid.share);
 
 /* ---------- picks ---------- */
 function picks(){
-  const d=D(st.dur),L=st.clang,U=st.ui==='tr'?'dk':'min';
-  const extra=st.dur==='cokuzun'?(L==='tr'?' uzun versiyon':' full'):'';
-  const pairs=[];st.cats.forEach(ci=>st.moods.forEach(mi=>pairs.push([C(ci),M(mi)])));
-  const N=Math.min(12,Math.max(5,pairs.length*2)),out=[],seen=new Set();
-  for(let i=0;out.length<N&&i<N*3;i++){
-    const [c,m]=pairs[(i+st.seed)%pairs.length],w=kw(m,L),x=w[(Math.floor(i/pairs.length)+st.seed)%w.length];
-    const q=`${c[L][1]} ${x}${extra}`;if(seen.has(q))continue;seen.add(q);
+  // Each group is OR: every pick matches one selected category, one mood and one duration.
+  const L=st.clang,U=st.ui==='tr'?'dk':'min',cs=st.cats.map(C),ms=st.moods.map(M),ds=DURS.filter(d=>st.durs.includes(d.id));
+  const n=Math.max(cs.length,ms.length,ds.length),combos=[];
+  // Diagonal walk first so every selected option shows up early, then the remaining combinations.
+  for(let k=0;k<n;k++)combos.push([cs[k%cs.length],ms[k%ms.length],ds[k%ds.length]]);
+  cs.forEach(c=>ms.forEach(m=>ds.forEach(d=>{if(!combos.some(x=>x[0]===c&&x[1]===m&&x[2]===d))combos.push([c,m,d])})));
+  const N=Math.min(16,Math.max(6,n*3)),out=[],seen=new Set(),kc={};
+  for(let i=0;out.length<N&&i<N*4;i++){
+    const [c,m,d]=combos[(i+st.seed)%combos.length],w=kw(m,L),x=w[((kc[m.id]=(kc[m.id]||0)+1)-1+st.seed)%w.length];
+    const extra=d.id==='cokuzun'?(L==='tr'?' uzun versiyon':' full'):'';
+    const q=`${c[L][1]} ${x}${extra}`;if(seen.has(q+d.id))continue;seen.add(q+d.id);
     out.push({k:'q:'+q+'|'+d.id,title:q.charAt(0).toLocaleUpperCase(L)+q.slice(1),url:'https://www.youtube.com/results?search_query='+encodeURIComponent(q)+'&sp='+d.sp,sub:m[st.ui][0]+' · '+c[st.ui][0]+' · '+d.v+' '+U,mood:m.id,cat:c.id,badge:d.v+' '+U});
   }
   return out;
@@ -317,25 +323,25 @@ function discover(){
   const L=st.ui;
   return `<div class="screen"><h1>${esc(greet())}.</h1><p class="lead">${esc(t('askSub'))}</p>
    ${weekCard(true)}${smartNote?`<p class="note">${ic('clock')}<span>${esc(t(smartNote))} ${esc(t('smartTail'))}</span></p>`:''}
-   <h2 style="margin-bottom:2px">${esc(t('ask'))}</h2><p class="small" style="margin:0 0 12px">${esc(t('multi'))}</p>
+   <h2 style="margin-bottom:2px">${esc(t('ask'))}<small>${st.moods.length} ${esc(t('selected'))}</small></h2><p class="small" style="margin:0 0 12px">${esc(t('multi'))}</p>
    <div class="moods">${MOODS.map(m=>`<button class="mood" style="--m:${m.c}" data-mood="${m.id}" aria-pressed="${st.moods.includes(m.id)}"><span style="color:${m.c}">${ic(m.ic)}</span>${esc(m[L][0])}</button>`).join('')}</div>
    <h2>${esc(t('cat'))}<small>${st.cats.length} ${esc(t('selected'))}</small></h2>
    <div class="cats" id="cats" style="flex-wrap:wrap;overflow:visible;margin-inline:0;padding-inline:0">${allCats().map(c=>`<button class="chip" data-cat="${c.id}" aria-pressed="${st.cats.includes(c.id)}">${esc(c[L][0])}</button>`).join('')}<button class="chip add" data-go="addcat">+ ${esc(t('addCat'))}</button></div>
    <form class="catform" id="catF" hidden><input id="catN" maxlength="40" placeholder="${esc(t('catPh'))}" aria-label="${esc(t('addCat'))}"><button class="primary" style="min-height:48px;padding:0 18px">${esc(t('add'))}</button></form>
-   <h2>${esc(t('dur'))}</h2>
-   <div class="durs">${DURS.map(d=>`<button class="dur" data-dur="${d.id}" aria-pressed="${st.dur===d.id}"><b>${d.v}</b><span>${esc(d[L])}</span></button>`).join('')}</div>
+   <h2>${esc(t('dur'))}<small>${st.durs.length} ${esc(t('selected'))}</small></h2>
+   <div class="durs">${DURS.map(d=>`<button class="dur" data-dur="${d.id}" aria-pressed="${st.durs.includes(d.id)}"><b>${d.v}</b><span>${esc(d[L])}</span></button>`).join('')}</div>
    <div class="cta"><button class="secondary" data-go="surprise">${ic('spark')}<span>${esc(t('surprise'))}</span></button><button class="primary" data-go="picks">${esc(t('go'))}</button></div></div>`;
 }
 function results(){
-  const ms=st.moods.map(M),cs=st.cats.map(C),m=ms[0],d=D(st.dur),L=st.ui;
+  const ms=st.moods.map(M),cs=st.cats.map(C),ds=DURS.filter(d=>st.durs.includes(d.id)),m=ms[0],L=st.ui,orJ=a=>a.join(' '+t('or')+' ');
   let list=picks();list.sort((a,b)=>!!seenRec(a.k)-!!seenRec(b.k));
   const total=list.length;if(st.hideSeen)list=list.filter(x=>!seenRec(x.k));
   const show=cs.slice(0,3),w=show.length===1?320:300,gap=show.length===1?0:10,W0=w*show.length+gap*(show.length-1);
   const art=show.map((c,i)=>`<svg x="${i*(w+gap)}" y="0" width="${w}" height="160" viewBox="0 0 320 160">${scene(c.id,ms[i%ms.length].c)}</svg>`).join('');
-  const why=ms.length>1?ms.map(x=>x[L][0]).join(' + ')+': '+t('mix'):m[L][1]+'.';
+  const why=ms.length>1?orJ(ms.map(x=>x[L][0]))+': '+t('mix'):m[L][1]+'.';
   return `<div class="screen"><div class="hero" style="background:linear-gradient(135deg,${ms.map(x=>x.c).join(',')}${ms.length===1?','+m.c:''})">
     <svg class="art" viewBox="0 0 ${W0} 160" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${art}</svg>
-    <h1>${esc(t('forYou'))}</h1><p>${esc(why)}</p><div class="pills">${ms.map(x=>`<span>${esc(x[L][0])}</span>`).join('')}${cs.map(x=>`<span>${esc(x[L][0])}</span>`).join('')}<span>${d.v} ${L==='tr'?'dk':'min'}</span></div></div>
+    <h1>${esc(t('forYou'))}</h1><p>${esc(why)}</p><div class="pills"><span>${esc(orJ(ms.map(x=>x[L][0])))}</span><span>${esc(orJ(cs.map(x=>x[L][0])))}</span><span>${esc(orJ(ds.map(x=>x.v)))} ${L==='tr'?'dk':'min'}</span></div></div>
    <div class="toolbar"><p class="small">${list.length} ${esc(t('suggestions'))} · ${esc(t('opens'))}${total>list.length?` · ${total-list.length} ${esc(t('hiddenN'))}`:''}</p><button class="secondary" style="min-height:44px" data-go="more">${ic('refresh')}<span>${esc(t('more'))}</span></button></div>
    ${list.length?`<div class="list">${list.map(vcard).join('')}</div>`:`<div class="empty"><b>${esc(t('allSeen'))}</b>${esc(t('allSeenSub'))}</div>`}</div>`;
 }
@@ -394,7 +400,7 @@ document.addEventListener('click',e=>{
   const el=e.target.closest('button,a');if(!el)return;
   if(el.dataset.mood){st.moods=toggleIn(st.moods,el.dataset.mood);st.mood=st.moods[0];smartNote=null;saveSet();render(true);return}
   if(el.dataset.cat){st.cats=toggleIn(st.cats,el.dataset.cat);st.cat=st.cats[0];saveSet();render(true);return}
-  if(el.dataset.dur){st.dur=el.dataset.dur;saveSet();document.querySelectorAll('[data-dur]').forEach(b=>b.setAttribute('aria-pressed',b===el));return}
+  if(el.dataset.dur){st.durs=toggleIn(st.durs,el.dataset.dur);st.dur=st.durs[0];saveSet();render(true);return}
   if(el.dataset.go==='picks'){logToday();go('oneriler');return}
   if(el.dataset.go==='topmood'){st.moods=[el.dataset.v];st.mood=el.dataset.v;smartNote=null;logToday();go('oneriler');return}
   if(el.dataset.go==='addcat'){const f=$('catF');f.hidden=!f.hidden;if(!f.hidden)$('catN').focus();return}
@@ -402,7 +408,7 @@ document.addEventListener('click',e=>{
   if(el.id==='sm'){st.smart=!st.smart;saveSet();render(true);return}
   if(el.id==='remS'){st.rem.on=!st.rem.on;saveSet();syncReminder();toast(t(st.rem.on?'remindOn':'remindOff'));render(true);return}
   if(el.dataset.go==='more'){st.seed++;saveSet();render();return}
-  if(el.dataset.go==='surprise'||el.id==='surpriseTop'){const p=a=>a[Math.floor(Math.random()*a.length)];st.mood=p(MOODS).id;st.cat=p(CATS).id;st.moods=[st.mood];st.cats=[st.cat];st.dur=p(DURS).id;st.seed=Math.floor(Math.random()*5);smartNote=null;saveSet();logToday();go('oneriler');return}
+  if(el.dataset.go==='surprise'||el.id==='surpriseTop'){const p=a=>a[Math.floor(Math.random()*a.length)];st.mood=p(MOODS).id;st.cat=p(CATS).id;st.moods=[st.mood];st.cats=[st.cat];st.dur=p(DURS).id;st.durs=[st.dur];st.seed=Math.floor(Math.random()*5);smartNote=null;saveSet();logToday();go('oneriler');return}
   if(el.dataset.set){st[el.dataset.set]=el.dataset.v;saveSet();render(true);return}
   if(el.id==='hs'){st.hideSeen=!st.hideSeen;saveSet();render(true);return}
   if(el.id==='rkw'){map={};ls.set('vs-map',map);render(true);return}
